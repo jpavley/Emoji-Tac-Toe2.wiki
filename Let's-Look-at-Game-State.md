@@ -10,13 +10,24 @@ There are several states to the game that need to be modeled. My goal is to sepa
 
 The original implementation mixed up all the games and states. This document fixes it.
 
-## Game 1: Single Player with AI
+## Game 2: Single Player with AI
 
-States
-
-| State | Logic |
+| State | UI |
 | ----- | ----- |
-| Player 1 Turn | Game board updated, status set, Cheat Button enabled |
-| AI Turn | Game board updated, status set, Cheat button disabled |
+| Player 1 Turn | Game board updated, status set, cheat button enabled |
+| AI Turn | Game board updated, status set, cheat button disabled |
 | Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
 
+### Use case
+
+- User hits new game, play again, or shakes the phone.
+- (A) Game board is clear and round variables are reset.
+- (B) Status is updated to reflect player one's turn, cheat button is enabled.
+- If player touches a cell, game board is updated and round is over.
+- If player touches the cheat button, game board is updated and round is over.
+- If round is over, board is searched for game over (a win, draw, or impossibility of either).
+- If game is not over, score is updated, game cells are updated, cheat button disabled
+  - AI becomes active player, AI updates game board and round is over
+  - score is updated, game cells are updated, go to (B)
+- If game is over, score is updated, game cells are updated, cheat button disabled, alert displayed
+  - When alert is pressed go to (A)
