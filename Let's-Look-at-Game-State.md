@@ -18,6 +18,20 @@ The original implementation mixed up all the games and states. This document fix
 | AI Turn | Game board updated, status set, cheat button disabled |
 | Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
 
+### Player vs AI round
+
+- User hits new game, play again, or shakes the phone.
+- (A) Game board is clear and round variables are reset.
+- (B) Status is updated to reflect player one's turn
+- If player touches a cell, game board is updated and round is over.
+- If round is over, board is searched for game over (a win, draw, or impossibility of either).
+- If game is not over, score is updated, game cells are updated
+  - AI becomes active player, AI updates game board and round is over
+  - score is updated, game cells are updated, go to (B)
+- If game is over, score is updated, game cells are updated, alert displayed
+  - When alert is pressed go to (A)
+
+
 ### Player vs AI with cheat button round
 
 - User hits new game, play again, or shakes the phone.
