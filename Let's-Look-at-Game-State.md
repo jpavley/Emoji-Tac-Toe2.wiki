@@ -10,7 +10,7 @@ There are several states to the game that need to be modeled. My goal is to sepa
 
 The original implementation mixed up all the games and states. This document fixes it.
 
-## Game 2: Single Player with AI
+## Game 1: Single Player with AI
 
 | State | UI |
 | ----- | ----- |
