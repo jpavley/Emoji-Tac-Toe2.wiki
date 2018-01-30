@@ -10,7 +10,7 @@ There are several states to the game that need to be modeled. My goal is to sepa
 
 The original implementation mixed up all the games and states. This document fixes it.
 
-## Game 1: Single Player with AI
+## Game 1: Single Player vs AI
 
 | State | UI |
 | ----- | ----- |
@@ -31,7 +31,7 @@ The original implementation mixed up all the games and states. This document fix
 - If game is over, score is updated, game cells are updated, alert displayed
   - When alert is pressed go to (A)
 
-## Game 2: Single Player with AI and Cheat Button
+## Game 2: Single Player va AI and Cheat Button
 
 | State | UI |
 | ----- | ----- |
@@ -39,7 +39,7 @@ The original implementation mixed up all the games and states. This document fix
 | AI Turn | Game board updated, status set, cheat button disabled |
 | Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
 
-### Player vs AI with cheat button round
+### Single Player vs AI and Cheat Button round
 
 - User hits new game, play again, or shakes the phone.
 - (A) Game board is clear and round variables are reset.
@@ -53,7 +53,7 @@ The original implementation mixed up all the games and states. This document fix
 - If game is over, score is updated, game cells are updated, cheat button disabled, alert displayed
   - When alert is pressed go to (A)
 
-## Game 3: Single Player "Instant Game" with AI only
+## Game 3: Single Player "Instant Game" vs AI
 
 | State | UI |
 | ----- | ----- |
@@ -61,7 +61,7 @@ The original implementation mixed up all the games and states. This document fix
 | AI Turn | Game board updated, status set |
 | Game Over | Game board updated, winning vector highlighted, status set, ready to start new game with touch |
 
-### Single Player "Instant Game" with AI round
+### Single Player "Instant Game" vs AI round
 
 - User hits new game, play again, or shakes the phone.
 - (A) Game board is clear and round variables are reset.
