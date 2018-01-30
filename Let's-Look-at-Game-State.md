@@ -18,7 +18,7 @@ The original implementation mixed up all the games and states. This document fix
 | AI Turn | Game board updated, status set, cheat button disabled |
 | Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
 
-### Use case
+### Player vs AI with cheat button round
 
 - User hits new game, play again, or shakes the phone.
 - (A) Game board is clear and round variables are reset.
