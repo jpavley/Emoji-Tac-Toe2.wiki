@@ -5,7 +5,7 @@ There are several states to the game that need to be modeled. My goal is to sepa
 1. Single Player Game with AI
 2. Single Player Game with AI and Cheat Button
 3. Single Player "Instant Game" with AI only
-4. Two Player Game with
+4. Two Player Game
 5. Two Player Game with Cheat Button
 
 The original implementation mixed up all the games and states. This document fixes it.
@@ -52,3 +52,25 @@ The original implementation mixed up all the games and states. This document fix
   - score is updated, game cells are updated, go to (B)
 - If game is over, score is updated, game cells are updated, cheat button disabled, alert displayed
   - When alert is pressed go to (A)
+
+## Game 3: Single Player "Instant Game" with AI only
+
+| State | UI |
+| ----- | ----- |
+| Player 1 Turn | Game board updated, status set |
+| AI Turn | Game board updated, status set |
+| Game Over | Game board updated, winning vector highlighted, status set, ready to start new game with touch |
+
+### Player vs AI with cheat button round
+
+- User hits new game, play again, or shakes the phone.
+- (A) Game board is clear and round variables are reset.
+- (B) Status is updated to reflect player one's turn
+- If player touches a cell, game board is updated and round is over.
+- If round is over, board is searched for game over (a win, draw, or impossibility of either).
+- If game is not over, score is updated, game cells are updated
+  - AI becomes active player, AI updates game board and round is over
+  - score is updated, game cells are updated, go to (B)
+- If game is over, score is updated, game cells are updated
+  - When any cell is touched go to (A)
+
