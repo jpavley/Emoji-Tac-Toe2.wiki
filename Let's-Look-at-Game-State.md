@@ -14,9 +14,9 @@ The original implementation mixed up all the games and states. This document fix
 
 | State | UI |
 | ----- | ----- |
-| Player 1 Turn | Game board updated, status set, cheat button enabled |
-| AI Turn | Game board updated, status set, cheat button disabled |
-| Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
+| Player 1 Turn | Game board updated, status set |
+| AI Turn | Game board updated, status set |
+| Game Over | Game board updated, winning vector highlighted, status set, alert displayed |
 
 ### Player vs AI round
 
@@ -31,6 +31,13 @@ The original implementation mixed up all the games and states. This document fix
 - If game is over, score is updated, game cells are updated, alert displayed
   - When alert is pressed go to (A)
 
+## Game 2: Single Player with AI and Cheat Button
+
+| State | UI |
+| ----- | ----- |
+| Player 1 Turn | Game board updated, status set, cheat button enabled |
+| AI Turn | Game board updated, status set, cheat button disabled |
+| Game Over | Game board updated, winning vector highlighted, status set, cheat button disabled, alert displayed |
 
 ### Player vs AI with cheat button round
 
